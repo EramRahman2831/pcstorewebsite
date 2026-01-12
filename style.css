@@ -1,0 +1,461 @@
+
+/* default spacing, * = every element */
+* {
+    /* space outside an element */
+    margin: 0;
+
+    /* space inside the element */
+    padding: 0;
+
+    /* border included in width/height */
+    box-sizing: border-box;
+}
+
+/* smooth scrolling for links */
+html {
+    scroll-behavior: smooth;
+}
+
+/*background for home screen*/
+.Homescreen {
+    background-image: url("images/bgpc.png");
+    background-size: cover;
+    background-position: 50% center;
+    background-repeat: no-repeat;
+    background-color: #0b0b12;
+    background-position: 75% center;
+    padding-top: 56px;
+}
+
+
+
+/* NAVBAR: navigation of website */
+.Navbar {
+    position: fixed;          
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 56px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 30px;
+    z-index: 1000;
+    background-color: transparent; 
+}
+
+
+
+/* navbar links */
+.Navbar a {
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    text-decoration: none;       
+    font-weight: 600;
+
+    transition: color 0.15s ease, transform 0.15s ease;
+}
+
+/* hover effect */
+.Navbar a:hover {
+    color: #6c4dff;
+    transform: scale(1.05);
+}
+
+/* left side: LOGO */
+.nav-left {
+    display: flex;
+    align-items: center;
+
+}
+
+
+/* right side: HOME/ Available / Sold / Contact */
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+/* the logo */
+.logo {
+    padding: 20px;
+    height: 200px;
+    width: auto;
+}
+
+/* HERO: home section */
+.hero {
+    min-height: calc(100vh - 56px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 80px;
+
+    
+    background-size: cover;
+    background-position: right center;
+    background-repeat: no-repeat;
+
+    position: relative;
+}
+
+
+/* EronPCs title */
+.hero h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 700;
+    font-size: 100px;
+    color: white;
+    letter-spacing: 1px;
+    text-shadow:
+        0 0 8px rgba(108, 77, 255, 0.4),
+        0 0 20px rgba(108, 77, 255, 0.2);
+}
+/* High-end PCs, Low-end Prices text */
+.hero p {
+    font-size: 20px;
+    color: #a6a6c2;
+    margin-bottom: 32px;
+}
+
+/* View Available PCs button */
+.hero-button {
+    display: inline-block;
+
+    padding: 14px 32px;
+
+    background-color: #6c4dff;
+    color: white;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    border-radius: 8px;
+
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* button hover */
+.hero-button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 10px 30px rgba(108, 77, 255, 0.45);
+}
+
+/* image of the PC on home screen */
+.hero-image img {
+    display:none;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+
+    padding: 80px 48px;
+
+    background: linear-gradient(
+        to bottom right,
+        rgba(11, 11, 18, 0.75),
+        rgba(11, 11, 18, 0.45)
+    );
+
+    border-radius: 18px;
+}
+
+.hero-content {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: heroFade 1s ease forwards;
+}
+
+@keyframes heroFade {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/*PCs section*/
+
+.section {
+    padding: 100px 80px;
+}
+
+.dark-section {
+    background-color: #000000;
+}
+
+.section h2 {
+    color: white;
+    font-size: 36px;
+    margin-bottom: 48px;
+    text-align: center;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+
+/*Available PCs*/
+.pc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 40px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* SOLD PCs */
+.pc-grid2 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.pc-grid2 .pc-card {
+  max-width: 320px;
+  width: 100%;
+}
+
+/*PC images and how it interacts*/
+
+.pc-card {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: transparent;
+    padding: 20px;
+    border-radius: 16px;
+    text-align: center;
+
+    transition: transform 0.2s ease;
+}
+
+.pc-card:hover {
+    transform: translateY(-6px);
+}
+
+.pc-card img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 16px;
+}
+
+.pc-card h3 {
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.pc-card h3 {
+    color: rgb(255, 255, 255);
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.contact-section {
+    background-color: rgb(85, 84, 84);
+    color: #0b0b12;
+    text-align: center;
+}
+
+.contact-section h2 {
+    color: #ffffff;
+}
+
+.contact-section p {
+    font-size: 18px;
+    margin-top: 12px;
+}
+
+
+/*SELL YOUR PC*/
+
+.sell-section {
+  text-align: center;
+}
+
+.sell-text {
+  color: #a6a6c2;
+  max-width: 600px;
+  margin: 0 auto 50px;
+  font-size: 18px;
+}
+
+.sell-cards {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.sell-card {
+  background: #14142b;
+  padding: 40px;
+  border-radius: 16px;
+  width: 300px;
+  text-align: center;
+}
+
+.sell-card h3 {
+  color: white;
+  margin-bottom: 12px;
+}
+
+.sell-card p {
+  color: #a6a6c2;
+  margin-bottom: 20px;
+}
+
+.sell-card button {
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: none;
+  background-color: #4c2fe1;
+  color: white;
+  font-weight: bold;
+  opacity: 0.6;
+ 
+
+}
+
+/*animation*/
+
+
+/* default: sections visible */
+section > * {
+  opacity: 1;
+  transform: none;
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+/* animate only when section is targeted */
+section:target > * {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: sectionFade 1s ease forwards;
+}
+
+@keyframes sectionFade {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   PC DETAIL PAGE
+========================= */
+
+.pc-detail-section {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #14142b, #000);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+  padding: 140px 80px;
+}
+
+/* LEFT SIDE */
+.pc-viewer {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.pc-viewer img {
+  width: 100%;
+  max-width: 520px;
+  filter: drop-shadow(0 30px 80px rgba(108, 77, 255, 0.35));
+  animation: floatPC 6s ease-in-out infinite;
+}
+
+/* FLOAT ANIMATION */
+@keyframes floatPC {
+  0%   { transform: translateY(0px); }
+  50%  { transform: translateY(-14px); }
+  100% { transform: translateY(0px); }
+}
+
+/* RIGHT SIDE */
+.pc-info {
+  flex: 1;
+  max-width: 520px;
+  color: white;
+  font-family: 'Gill Sans', Calibri, sans-serif;
+}
+
+.pc-info h1 {
+  font-size: 42px;
+  margin-bottom: 12px;
+}
+
+.price {
+  font-size: 32px;
+  color: #6c4dff;
+  font-weight: bold;
+  margin-bottom: 24px;
+}
+
+.description {
+  color: #a6a6c2;
+  margin-bottom: 28px;
+  line-height: 1.6;
+}
+
+.pc-info h3 {
+  margin-top: 24px;
+  margin-bottom: 10px;
+}
+
+.pc-info ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.pc-info li {
+  color: #a6a6c2;
+  margin-bottom: 6px;
+}
+
+/* BUY BUTTON */
+.buy-button {
+  display: inline-block;
+  margin-top: 32px;
+  padding: 14px 32px;
+  background-color: #6c4dff;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.buy-button:hover {
+  transform: scale(1.08);
+  box-shadow: 0 12px 30px rgba(108, 77, 255, 0.45);
+}
+
+/* MOBILE */
+@media (max-width: 900px) {
+  .pc-detail-section {
+    flex-direction: column;
+    gap: 40px;
+    padding: 120px 30px;
+  }
+
+  .pc-info h1 {
+    text-align: center;
+  }
+
+  .pc-info {
+    text-align: center;
+  }
+}

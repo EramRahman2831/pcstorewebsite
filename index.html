@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <head>
+        <!-- meta means information that the user doesnt 
+         see but the website uses -->
+        <meta charset = "UTF-8" />
+        <!-- viewing space based on the device (it is different if on phone) also it doesnt zoom in automatically-->
+        <meta name = "viewport" content = "width=device-width, initial-scale = 1.0" />
+        <!-- the title -->
+        <title>STACKED</title>
+        <!-- it connects this file to the css (front end)-->
+        <link rel = "stylesheet" href = "style.css" /> 
+    </head>
+    <!-- everything the user sees-->
+    <body>
+        <header class = "Homescreen">
+            <!-- NAVBAR -->
+            <header class="Navbar">
+                <!-- LEFT -->
+                <div class="nav-left">
+                    <img src="images/stacked-pc-logo.png" alt="EronPCs Logo" class="logo" />
+                </div>
+
+                <!-- CENTER (empty, keeps spacing balanced) -->
+                <div class="nav-center"></div>
+
+                <!-- RIGHT -->
+                <div class="nav-right">
+                    <a href = "#home">Home</a>
+                    <a href="#available">Available PCs</a>
+                    <a href="#sold">Previously Sold PCs</a>
+                    <a href="#sell">Sell Your PC</a>
+                    <a href="#contact" class="nav-button">Contact Us</a>
+                </div>
+            </header>
+
+            <!-- HERO -->
+            <section class="hero" id="home">
+                <div class="hero-content">
+                    <h1>STACKED</h1>
+                    <p>High-end PCs, Low-end Prices</p>
+                    <a href="#available" class="hero-button">View Available PCs</a>
+                </div>
+
+                <div class="hero-image">
+                    <img src="images/bgpc.png" alt="Gaming PC" />
+                </div>
+            </section>
+        </header>
+        
+        <!-- AVAILABLE PCs -->
+        <section id="available" class="section dark-section">
+            <h2>Available PCs</h2>
+
+            <div class="pc-grid">
+                <a href = "pc.html">
+                    <div class="pc-card">
+                        <img src="images/selling1-pc.png" alt="STACKED RTX 5070 Gaming PC">
+                        <h3>
+                            Price: $900 <br>
+                            <br>
+                            Specs: <br>
+                            RTX 3080 <br>
+                            Ryzen 7 5800x <br>
+                            16gb DDR4 3200MHZ <br>
+                            1TB SSD
+                        </h3>
+                    </div>
+                </a>
+            
+            <a href = "pc2.html">
+                <div class="pc-card">
+                    <img src="images/selling2-pc.png" alt="PC 2">
+                    <h3>
+                        Price: $1200 <br>
+                        <br>
+                        Specs: <br>
+                        RTX 5070 <br>
+                        Ryzen 7 5800x <br>
+                        32gb DDR4 3200MHZ <br>
+                        1TB SSD
+                    </h3>
+                </div>
+            </a>
+            </div>
+        </section>
+
+            <!-- PREVIOUSLY SOLD PCs -->
+        <section id="sold" class="section dark-section">
+            <h2>Previously Sold PCs</h2>
+
+            <div class="pc-grid2">
+                <div class="pc-card"><img src="images/sold1-pc.png"><h3>
+                    Price: $800 <br>
+                    <br>
+                    Specs: <br>
+                    RTX 3080 <br>
+                    Ryzen 5 5600x <br>
+                    16gb DDR4 3200MHZ <br>                        1TB SSD
+                </h3></div>
+                <div class="pc-card"><img src="images/sold2-pc.png"><h3>
+                    Price: $650 <br>
+                    <br>
+                    Specs: <br>
+                    RTX 3070 <br>
+                    Ryzen 5 5600g <br>
+                    16gb DDR4 3200MHZ <br>
+                    1TB SSD
+                </h3></div>
+                <div class="pc-card"><img src="images/sold3-pc.png"><h3>
+                    Price: $1850 <br>
+                    <br>
+                    Specs: <br>
+                    RTX 5080 <br>
+                    Ryzen 7 7700x <br>
+                    32gb DDR5 6000MHZ <br>
+                    1TB SSD
+                </h3></div>
+                <div class="pc-card"><img src="images/sold4-pc.png"><h3>
+                    Price: $500 <br>
+                    <br>
+                    Specs: <br>
+                    RTX 3060 <br>
+                    Ryzen 5 5600 <br>
+                    16gb DDR4 3200MHZ <br>
+                    1TB SSD
+                </h3></div>
+                <div class="pc-card"><img src="images/sold5-pc.png"><h3>
+                    Price: $1500 <br>
+                    <br>
+                    Specs: <br>
+                    RTX 4080 <br>
+                    Ryzen 7 5800x <br>
+                    32gb DDR4 3200MHZ <br>
+                    1TB SSD
+                </h3></div>
+            </div>
+        </section>
+
+        <!-- Sell your pc/components -->
+        <section id="sell" class="section dark-section sell-section">
+            <h2>Sell Your Gaming PC</h2>
+
+            <p class="sell-text">
+                Have a gaming PC you want to sell?  
+                We’re expanding to accept full PCs — and soon, individual components.
+            </p>
+
+            <div class="sell-cards">
+                <div class="sell-card">
+                    <h3>Sell a Full PC</h3>
+                    <p>Send us your specs and photos. We’ll review and make an offer.</p>
+                    <button>Contact Us</button>
+                </div>
+
+                <div class="sell-card">
+                    <h3>Sell PC Parts</h3>
+                    <p>GPUs, CPUs, RAM, storage, and more.</p>
+                    <button>Contact Us</button>
+                </div>
+            </div>
+        </section>
+
+            <!-- CONTACT -->
+            <section id="contact" class="section contact-section">
+            <h4>Contact Us</h4>
+            <p>Email: <strong>eronpcs@gmail.com</strong></p>
+            <p>Questions about a custom PC or need general customer service? Reach out anytime.</p>
+        </section>
+    </body>
+</html>
