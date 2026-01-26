@@ -458,3 +458,105 @@ section:target > * {
     text-align: center;
   }
 }
+
+/* =========================
+        MOBILE
+========================= */
+
+/* TABLETS & SMALL LAPTOPS */
+@media (max-width: 1000px) {
+
+  /* HERO */
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 30px;
+  }
+
+  .hero h1 {
+    font-size: 64px;
+  }
+
+  .hero-content {
+    padding: 40px 30px;
+  }
+
+  /* SECTIONS */
+  .section {
+    padding: 80px 40px;
+  }
+
+  /* SELL CARDS */
+  .sell-cards {
+    flex-wrap: wrap;
+  }
+}
+
+/* PHONES */
+@media (max-width: 600px) {
+
+  /* NAVBAR */
+  .Navbar {
+    padding: 0 16px;
+  }
+
+  .nav-right {
+    display: none; /* hides links on small screens */
+  }
+
+  .logo {
+    height: 60px;
+  }
+
+  /* HERO */
+  .hero {
+    padding: 30px 20px;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  /* SECTIONS */
+  .section {
+    padding: 60px 20px;
+  }
+
+  /* PC CARDS */
+  .pc-grid,
+  .pc-grid2 {
+    gap: 24px;
+  }
+
+  .pc-card h3 {
+    font-size: 16px;
+  }
+
+  /* SELL SECTION */
+  .sell-card {
+    width: 100%;
+    max-width: 320px;
+  }
+}
+
+/* PC DETAIL PAGE */
+@media (max-width: 900px) {
+
+  .pc-detail-section {
+    flex-direction: column;
+    gap: 40px;
+    padding: 120px 24px;
+  }
+
+  .pc-info {
+    text-align: center;
+  }
+
+  .pc-info h1 {
+    font-size: 34px;
+  }
+}
